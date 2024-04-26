@@ -12,7 +12,7 @@ If you would like to help to translate the project to other languages, here you 
 
 #### Translations in 0.1.2:
 
-|  Language |    Status   |                                              Translators/Notes                                             |
-|:---------:|:-----------:|:----------------------------------------------------------------------------------------------------------:|
-| **en-US** | **Default** | Present in every version by default                                                                        |
-| **ru-Ru** | **Default** | Originally made by **DimensionPainter**, then continued by GridExpert. Present in every version by default |
+|  Language |    Status   |                                     Translators/Notes                                     |
+|:---------:|:-----------:|:-----------------------------------------------------------------------------------------:|
+| **en-US** | **Default** | Present in every version by default                                                       |
+| **ru-Ru** | **Default** | Originally made by **DimensionPainter**, then continued by GridExpert. Present by default |
