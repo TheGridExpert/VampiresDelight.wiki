@@ -15,4 +15,4 @@ If you would like to help to translate the project to other languages, here you 
 |  Language |    Status   |                           Translators/Notes                           |
 |:---------:|:-----------:|:---------------------------------------------------------------------:|
 | **en-US** | **Default** | Present in every version                                              |
-| **ru-Ru** | **Default** | **Originally made by DimensionPainter, then continued by GridExpert** |
+| **ru-Ru** | **Default** | Originally made by **DimensionPainter**, then continued by GridExpert |
