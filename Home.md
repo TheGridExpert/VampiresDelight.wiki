@@ -2,7 +2,7 @@ Welcome to the **Vampire's Delight** wiki!
 
 Here is located the general information about the mod: block and item usage, effects, important notes, configuration, etc.
 
-**Wiki is under development, so it may not contain all the information.**
+**Wiki is under development, so it may not contain all the information.** (note: currently it contains nothing)
 
 ## Contributing
 
