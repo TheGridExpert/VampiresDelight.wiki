@@ -27,3 +27,7 @@ The effect can be obtained by eating **Snow-White Ice Cream**, which will last f
 Can be brewed by hunters with the **Master Brewer** skill. The recipe accepts any kind of holy water. The potion can be improved like all other potions, but it is **deadly to non-hunters**.
 
 <img src="https://i.imgur.com/Ic3ThYI.png" alt="Blessing potion recipe" width="500"/>
+
+# Dissolving
+
+Dissolves clothes and armour worn by player or mob. Creative only, can't be received in survival.
