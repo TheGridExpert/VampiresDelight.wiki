@@ -1,4 +1,4 @@
-### <span style="font-size: 1.5em; font-weight: bold;">**[[Home|Home]]**</span>
+## [[Home|Home]]
 
 ### Content
 - [[Effects|Effects]]
