@@ -1,4 +1,4 @@
-#### **[[Home|Home]]**
+## [[Home|Home]]
 
-### Content
+## Content
 - [[Effects|Effects]]
