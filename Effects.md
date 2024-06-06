@@ -18,6 +18,8 @@ Can be brewed by hunters with the **Master Brewer** skill. The potion can be imp
 
 Banishes phantoms and ghosts around the player within a radius proportional to the level of the effect. Cannot be used by vampires.
 
+## Ways to obtain:
+
 ### Food
 
 The effect can be obtained by eating **Snow-White Ice Cream**, which will last for 3 minutes.
