@@ -1,5 +1,3 @@
-# Vampire Bite
-
 Vampire Bite heals the player based on the amount of damage dealt. The maximum level is 3, and it is **exclusive to vampire swords**, including the Heart Seeker and Heart Striker.
 
 However, not every hit will result in healing. The chance of restoring health depends on the enchantment level. By default, it has a 25% chance at level 1, 30% at level 2, and 35% at level 3. These values can be adjusted in configurations.
