@@ -6,6 +6,6 @@ However, not every hit will result in healing. The chance of restoring health de
 
 The maximum amount of health that can be restored per hit is 1.5 hearts by default, but this can be modified the config file as well. This limit was made to prevent enormous healing when dealing high damage to powerful mobs, particularly (mini) bosses like warden and wither.
 
-## Where acquire:
+## Where to acquire:
 
-Va
+This enchantment is exclusive to dungeons, similar to Swift Sneak, and cannot be obtained from villagers or through the Enchantment Table. It can only be found in the chests of various Vampirism mod's dungeons, including Crypt, Vampire Hut, Vampire Altar, and Vampire Dungeon.
