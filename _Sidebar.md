@@ -2,4 +2,6 @@
 
 ### Content
 - **[[Effects|Effects]]**
-- **[[Enchantments|Enchantments]]**
+
+### Enchantments
+- **[[Vampire Bite|Vampire Bite]]**
