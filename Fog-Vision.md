@@ -11,7 +11,3 @@ The effect can be obtained by eating **Pure Sorbet**, which is **suitable for al
 Can be brewed by hunters with the **Master Brewer** skill. The potion can be improved like all other potions, but it is **deadly to non-hunters**.
 
 <img src="https://i.imgur.com/XGDl8oh.png" alt="Fog vision potion recipe" width="500"/>
-
-# Dissolving
-
-Dissolves clothes and armour worn by player or mob. Creative only, can't be received in survival.
