@@ -1,7 +1,8 @@
 ## [[Home|Home]]
 
-### Content
+### Effects
 - **[[Effects|Effects]]**
+- **[[Blessing|Blessing]]**
 
 ### Enchantments
 - **[[Vampire Bite|Vampire Bite]]**
