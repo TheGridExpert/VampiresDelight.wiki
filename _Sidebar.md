@@ -2,3 +2,4 @@
 
 ### Content
 - **[[Effects|Effects]]**
+- **[[Enchantments|Enchantments]]**
