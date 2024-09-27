@@ -8,9 +8,9 @@ Here is located the general information about the mod: block and item usage, eff
 
 ### Translation
 
-If you would like to help to translate the project to other languages, here you can find the list of existing translations in latest versions (the older ones may not contain it). If the language isn't here, it means that the mod hasn't been translated to this language yet. The mod is still under development, so the translation files often change. However, any help would be greatly appreciated, it's always an honor. Feel free to ask questions at out [Discord server](https://discord.gg/x6P2fHtq). You can also send a translation there or directly with pull request.
+If you would like to help to translate the project to other languages, here you can find the list of existing translations in latest versions (the older ones may not contain it). If the language isn't here, it means that the mod hasn't been translated to this language yet. The mod is still under development, so the translation files often change. However, any help would be greatly appreciated, it's always an honour. Feel free to ask questions at out [Discord server](https://discord.gg/x6P2fHtq). You can also send a translation there or directly with pull request.
 
-#### Translations in 0.1.7:
+#### Translations in 0.1.9b-1.21:
 
 | Language | Status | Translators/Notes |
 |:-|:-|:-|
@@ -18,5 +18,5 @@ If you would like to help to translate the project to other languages, here you 
 | **en-Gb** | ⏺️ **Default** | Present in every version by default |
 | **ru-Ru** | ⏺️ **Default** | Originally made by **DimensionPainter**, then continued by GridExpert. Present by default |
 | **uk-Ua** | ⏺️ **Default** | Present in every version by default |
-| **fr-Fr** | ✅ **Done** | **Cursed Shadow** |
-| **fr-Ca** | ✅ **Done** | **Cursed Shadow** |
+| **fr-Fr** | 🅿️ **Partial** | **Cursed Shadow** |
+| **fr-Ca** | 🅿️ **Partial** | **Cursed Shadow** |
