@@ -1,7 +1,7 @@
 ## [[Home|Home]]
 
 ### Effects
-- **[[Effects|Effects]]**
+- **[[Fog Vision|Fog Vision]]**
 - **[[Blessing|Blessing]]**
 
 ### Enchantments
