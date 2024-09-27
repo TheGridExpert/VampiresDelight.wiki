@@ -16,7 +16,7 @@ If you would like to help to translate the project to other languages, here you 
 |:-|:-|:-|
 | **en-Us** | ⏺️ **Default** | Present in every version by default |
 | **en-Gb** | ⏺️ **Default** | Present in every version by default |
-| **ru-Ru** | ⏺️ **Default** | Originally made by **DimensionPainter**, then continued by GridExpert. Present by default |
 | **uk-Ua** | ⏺️ **Default** | Present in every version by default |
+| **ru-Ru** | ⏺️ **Default** | Originally made by **DimensionPainter**, then continued by GridExpert. Present by default |
 | **fr-Fr** | 🅿️ **Partial** | **Cursed Shadow** |
 | **fr-Ca** | 🅿️ **Partial** | **Cursed Shadow** |
